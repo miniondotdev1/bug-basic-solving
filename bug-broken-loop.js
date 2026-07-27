@@ -22,4 +22,76 @@ function sumRange(n) {
   }
   return total;
 }
-console.log(sumRange(4));
+// console.log(sumRange(4));
+
+
+/* 14-2: Broken Loop (2) */
+
+// Condition:
+// Return the sum of all numbers in the array.
+
+function sumArray(numbers){
+    let total = 0;
+
+    for(let i = 0; i <= numbers.length; i++){
+        total += numbers[i].toFixed(2);
+    }
+
+    return total;
+}
+
+// console.log(sumArray([10, 20.2244, 30.524]));
+
+// solving
+
+function sumArray(numbers){
+    let total = 0;
+
+    for(let i = 0; i < numbers.length; i++){
+        // console.log(numbers[i])
+        total += Number(numbers[i].toFixed(2));
+    }
+
+    return total;
+}
+
+// console.log(sumArray([10, 20.2244, 30.524]));
+
+
+/* 14-3: Broken Loop (3) */
+
+// Condition:
+// Count how many even numbers are present in the array.
+
+function countEven(numbers){
+  let count = 0;
+
+  for(let i = 0; i < numbers.length; i++){
+    if(numbers[i] % 2 === 0){
+      count ++,
+      i++
+    }
+  }
+  return count;
+}
+
+// console.log(countEven([2, 4, 7, 5, 6, 8, 10, 11, 20, 22]));
+
+// solving
+
+
+function countEven(numbers){
+  let count = 0;
+
+  for(let i = 0; i < numbers.length; i++){
+    if(numbers[i] % 2 === 0){
+      count ++;
+    }
+  }
+  return count;
+}
+
+console.log(countEven([2, 4, 7, 5, 6, 8, 10, 11, 20, 22]));
+
+
+
