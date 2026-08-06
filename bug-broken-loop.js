@@ -91,7 +91,15 @@ function countEven(numbers){
   return count;
 }
 
-console.log(countEven([2, 4, 7, 5, 6, 8, 10, 11, 20, 22]));
+// console.log(countEven([2, 4, 7, 5, 6, 8, 10, 11, 20, 22]));
 
 
+// 14-4: Debug a Broken Array Problem
+
+ 
+function getFirstElement(arr) {
+  return arr[1]; // find the bug
+}
+ 
+console.log(getFirstElement([10, 20, 30])); // Expected: 10 (currently returns 20)
 
