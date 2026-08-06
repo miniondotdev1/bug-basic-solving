@@ -158,5 +158,77 @@ function getOddNumbers(numbers) {
   return odds;
 }
  
-console.log(getOddNumbers([1, 2, 3, 4, 5, 6])); // Expected: [1, 3, 5]
+// console.log(getOddNumbers([1, 2, 3, 4, 5, 6])); // Expected: [1, 3, 5]
+
+
+// Task 14-8: Apply the Full Debugging Process
+
+// Apply the full debugging process to find this bug
+ 
+function countVowels(str) {
+  let vowels = "aeiou";
+  let count = 0;
+ 
+  for (let i = 0; i < str.length; i++) { // find the bug
+    if (vowels.includes(str[i])) {
+      count = count + 1;
+    }
+  }
+ 
+  return count;
+}
+ 
+// console.log(countVowels("orange")); // Expected: 3
+
+
+// Task 14-9: Final Homework Set (Module Summary)
+
+function celsiusToFahrenheit(celsius) {
+  return (celsius * 9 / 5) + 32; // find the bug
+}
+ 
+// console.log(celsiusToFahrenheit(0)); // Expected: 32
+
+// 14-9B: Array Sum Skips a Number
+
+
+function sumArray(numbers) {
+  let total = 0;
+ 
+  for (let i = 0; i < numbers.length; i++) { // find the bug
+    total = total + numbers[i];
+  }
+ 
+  return total;
+}
+ 
+// console.log(sumArray([1, 2, 3, 4])); // Expected: 10
+
+
+// 14-9C: String Repeat
+// Problem Statement: Should return a string repeated a given number of times.
+
+function repeatString(str, times) {
+  let result = "";
+ 
+  for (let i = 0; i < times; i++) {
+    result += str; // find the bug
+    // result = str.repeat(times)
+  }
+ 
+  return result;
+}
+ 
+// console.log(repeatString("ab", 3)); // Expected: "ababab"
+
+
+function updateAge(person, newAge) {
+  person.age = newAge; // find the bug
+  return person;
+}
+ 
+console.log(updateAge({ name: "Lee", age: 20 }, 21));
+// Expected: { name: "Lee", age: 21 }
+
+
 
